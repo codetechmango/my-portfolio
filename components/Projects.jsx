@@ -20,8 +20,8 @@ const projects = [
     ],
     tech: ['Next.js', 'FastAPI', 'PostgreSQL', 'Tailwind CSS', 'Vercel', 'Render'],
     github: 'https://github.com/codetechmango/VoltPulse.git',
-    demo: 'https://smart-electricity-system-j5lz-n7bc97jb7-codetechmangos-projects.vercel.app',
-    titleLink: 'https://smart-electricity-system-j5lz-n7bc97jb7-codetechmangos-projects.vercel.app',
+    demo: 'https://smart-electricity-system-j5lz.vercel.app/',
+    titleLink: 'https://smart-electricity-system-j5lz.vercel.app/',
     hasDemo: true,
   },
   {
@@ -60,15 +60,15 @@ const projects = [
     ],
     tech: ['PHP', 'MySQL', 'Bootstrap', 'JavaScript', 'SQL'],
     github: 'https://github.com/codetechmango/PGConnect.git',
-    demo: null,
-    titleLink: 'https://github.com/codetechmango/PGConnect.git',
-    hasDemo: false,
+    demo: 'https://pg-connect-kohl.vercel.app/',
+    titleLink: 'https://pg-connect-kohl.vercel.app/',
+    hasDemo: true,
   },
 ];
 
 export default function Projects() {
   return (
-    <section className="py-20 relative bg-slate-100/40 dark:bg-slate-950/40 border-t border-slate-200 dark:border-slate-900 transition-colors duration-300" id="projects">
+    <section className="py-20 relative bg-slate-950/40 border-t border-slate-900" id="projects">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -79,13 +79,13 @@ export default function Projects() {
           transition={{ duration: 0.5 }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-cyan-400 mb-2">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-cyan-400 mb-2">
             Portfolio Showcase
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-slate-100 tracking-tight">
+          <h3 className="text-3xl sm:text-4xl font-bold text-slate-100 tracking-tight">
             Featured <span className="gradient-text">Engineering Projects</span>
           </h3>
-          <p className="mt-4 text-slate-700 dark:text-slate-400 text-base leading-relaxed">
+          <p className="mt-4 text-slate-400 text-base leading-relaxed">
             Real-world systems engineered with modern web stacks, scalable APIs, machine learning pipelines, and secure cloud infrastructure.
           </p>
         </motion.div>
@@ -110,10 +110,10 @@ export default function Projects() {
                   {/* Category Header */}
                   <div className="flex items-center justify-between mb-4">
                     <div className="flex items-center gap-2">
-                      <div className="w-9 h-9 rounded-xl bg-slate-100 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/80 flex items-center justify-center">
-                        <Icon className="w-5 h-5 text-indigo-600 dark:text-cyan-400" />
+                      <div className="w-9 h-9 rounded-xl bg-slate-800/90 border border-slate-700/80 flex items-center justify-center">
+                        <Icon className="w-5 h-5 text-cyan-400" />
                       </div>
-                      <span className="text-xs font-mono text-indigo-700 dark:text-cyan-300 bg-indigo-50 dark:bg-indigo-950/80 border border-indigo-200 dark:border-indigo-800/50 px-2.5 py-1 rounded-full font-semibold">
+                      <span className="text-xs font-mono text-cyan-300 bg-indigo-950/80 border border-indigo-800/50 px-2.5 py-1 rounded-full font-semibold">
                         {project.category}
                       </span>
                     </div>
@@ -126,25 +126,25 @@ export default function Projects() {
                     rel="noopener noreferrer"
                     className="block group/title"
                   >
-                    <h4 className="text-xl font-bold text-slate-900 dark:text-slate-100 group-hover/title:text-indigo-600 dark:group-hover/title:text-cyan-300 transition-colors flex items-center justify-between">
+                    <h4 className="text-xl font-bold text-slate-100 group-hover/title:text-cyan-300 transition-colors flex items-center justify-between">
                       <span>{project.title}</span>
-                      <ArrowUpRight className="w-5 h-5 text-slate-400 dark:text-slate-500 group-hover/title:text-indigo-600 dark:group-hover/title:text-cyan-400 group-hover/title:translate-x-0.5 group-hover/title:-translate-y-0.5 transition-transform" />
+                      <ArrowUpRight className="w-5 h-5 text-slate-500 group-hover/title:text-cyan-400 group-hover/title:translate-x-0.5 group-hover/title:-translate-y-0.5 transition-transform" />
                     </h4>
                   </a>
-                  <p className="text-xs text-indigo-600 dark:text-indigo-300/90 font-semibold mt-1 mb-4">
+                  <p className="text-xs text-indigo-300/90 font-semibold mt-1 mb-4">
                     {project.subtitle}
                   </p>
 
                   {/* Detailed Description */}
-                  <p className="text-slate-700 dark:text-slate-400 text-sm leading-relaxed mb-5">
+                  <p className="text-slate-400 text-sm leading-relaxed mb-5">
                     {project.description}
                   </p>
 
                   {/* Feature Bullets */}
                   <div className="space-y-2 mb-6">
                     {project.features.map((feat, fIdx) => (
-                      <div key={fIdx} className="flex items-start gap-2 text-xs text-slate-800 dark:text-slate-300">
-                        <span className="text-indigo-600 dark:text-cyan-400 font-bold mt-0.5">•</span>
+                      <div key={fIdx} className="flex items-start gap-2 text-xs text-slate-300">
+                        <span className="text-cyan-400 font-bold mt-0.5">•</span>
                         <span>{feat}</span>
                       </div>
                     ))}
@@ -154,11 +154,11 @@ export default function Projects() {
                 {/* Card Footer: Tech Tags & Links */}
                 <div>
                   {/* Tech Tags */}
-                  <div className="flex flex-wrap gap-1.5 pt-4 border-t border-slate-200 dark:border-slate-800/80 mb-5">
+                  <div className="flex flex-wrap gap-1.5 pt-4 border-t border-slate-800/80 mb-5">
                     {project.tech.map((t) => (
                       <span
                         key={t}
-                        className="px-2.5 py-1 rounded-md text-[11px] font-mono font-semibold text-slate-800 dark:text-slate-300 bg-slate-100 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700/50"
+                        className="px-2.5 py-1 rounded-md text-[11px] font-mono font-semibold text-slate-300 bg-slate-800/70 border border-slate-700/50"
                       >
                         {t}
                       </span>
@@ -173,9 +173,9 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className={`${
                         project.hasDemo ? 'flex-1' : 'w-full'
-                      } inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-800 dark:text-slate-200 bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/80 hover:bg-slate-200 dark:hover:bg-slate-700 hover:text-slate-950 dark:hover:text-white transition-all duration-200 shadow-sm`}
+                      } inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-200 bg-slate-800/80 border border-slate-700/80 hover:bg-slate-700 hover:text-white transition-all duration-200 shadow-sm`}
                     >
-                      <Github className="w-4 h-4 text-slate-700 dark:text-slate-300" />
+                      <Github className="w-4 h-4 text-slate-300" />
                       <span>Code Repo</span>
                     </a>
 

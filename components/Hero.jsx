@@ -24,14 +24,14 @@ export default function Hero() {
               initial={{ opacity: 0, scale: 0.9 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: 0.1, duration: 0.4 }}
-              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-50/80 text-indigo-700 border border-indigo-200 dark:bg-indigo-950/60 dark:text-cyan-300 dark:border-indigo-800/60 text-xs font-semibold mb-6 shadow-sm"
+              className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-indigo-950/60 text-cyan-300 border border-indigo-800/60 text-xs font-semibold mb-6 shadow-sm"
             >
               <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-cyan-500 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-cyan-500"></span>
               </span>
               <span>Available for Software Engineering Roles</span>
-              <Sparkles className="w-3.5 h-3.5 text-indigo-600 dark:text-cyan-300" />
+              <Sparkles className="w-3.5 h-3.5 text-cyan-300" />
             </motion.div>
 
             {/* Greeting & Name */}
@@ -39,9 +39,9 @@ export default function Hero() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.2, duration: 0.5 }}
-              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight leading-[1.15]"
+              className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-slate-100 tracking-tight leading-[1.15]"
             >
-              <span className="block text-slate-700 dark:text-slate-400 text-lg sm:text-xl lg:text-2xl font-medium mb-1">
+              <span className="block text-slate-400 text-lg sm:text-xl lg:text-2xl font-medium mb-1">
                 Hi, I'm
               </span>
               <span className="gradient-text">G Sai Kiran</span>
@@ -52,9 +52,9 @@ export default function Hero() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.3, duration: 0.5 }}
-              className="mt-4 flex items-center gap-2 text-indigo-600 dark:text-indigo-300 font-semibold text-lg sm:text-xl"
+              className="mt-4 flex items-center gap-2 text-indigo-300 font-semibold text-lg sm:text-xl"
             >
-              <Code className="w-5 h-5 text-indigo-600 dark:text-cyan-400 flex-shrink-0" />
+              <Code className="w-5 h-5 text-cyan-400 flex-shrink-0" />
               <span>Integrated M.Tech Software Engineering Student @ VIT Chennai</span>
             </motion.div>
 
@@ -63,12 +63,12 @@ export default function Hero() {
               initial={{ opacity: 0, y: 15 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.4, duration: 0.5 }}
-              className="mt-5 text-slate-700 dark:text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl font-normal"
+              className="mt-5 text-slate-400 text-base sm:text-lg leading-relaxed max-w-2xl font-normal"
             >
-              Specializing in <span className="text-slate-900 dark:text-slate-200 font-semibold">Full-Stack Web Architecture</span>,{' '}
-              <span className="text-slate-900 dark:text-slate-200 font-semibold">Cloud Systems</span>,{' '}
-              <span className="text-slate-900 dark:text-slate-200 font-semibold">Security</span>, and{' '}
-              <span className="text-slate-900 dark:text-slate-200 font-semibold">Applied AI/ML</span>. Building high-performance, resilient digital solutions from code to cloud.
+              Specializing in <span className="text-slate-200 font-semibold">Full-Stack Web Architecture</span>,{' '}
+              <span className="text-slate-200 font-semibold">Cloud Systems</span>,{' '}
+              <span className="text-slate-200 font-semibold">Security</span>, and{' '}
+              <span className="text-slate-200 font-semibold">Applied AI/ML</span>. Building high-performance, resilient digital solutions from code to cloud.
             </motion.p>
 
             {/* Action Buttons & Social Icons */}
@@ -90,9 +90,9 @@ export default function Hero() {
               {/* Secondary CTA */}
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm bg-white text-slate-800 border border-slate-300 hover:bg-slate-50 dark:bg-slate-900/80 dark:text-slate-200 dark:border-slate-700/80 dark:hover:bg-slate-800 transition-all duration-300 hover:-translate-y-0.5 shadow-sm"
+                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm bg-slate-900/80 text-slate-200 border border-slate-700/80 hover:bg-slate-800 transition-all duration-300 hover:-translate-y-0.5 shadow-sm"
               >
-                <Mail className="w-4 h-4 text-indigo-600 dark:text-cyan-400" />
+                <Mail className="w-4 h-4 text-cyan-400" />
                 <span>Get in Touch</span>
               </a>
 
@@ -101,7 +101,7 @@ export default function Hero() {
                 <a
                   href="mailto:kiran18.ganesh@gmail.com"
                   title="Email G Sai Kiran"
-                  className="p-3 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 shadow-sm dark:bg-slate-900/80 dark:border-slate-800 dark:text-slate-400 dark:hover:text-cyan-400 transition-all duration-300 hover:scale-105"
+                  className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-cyan-400 shadow-sm transition-all duration-300 hover:scale-105"
                 >
                   <Mail className="w-5 h-5" />
                 </a>
@@ -110,7 +110,7 @@ export default function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   title="GitHub Profile"
-                  className="p-3 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 shadow-sm dark:bg-slate-900/80 dark:border-slate-800 dark:text-slate-400 dark:hover:text-cyan-400 transition-all duration-300 hover:scale-105"
+                  className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-cyan-400 shadow-sm transition-all duration-300 hover:scale-105"
                 >
                   <Github className="w-5 h-5" />
                 </a>
@@ -119,7 +119,7 @@ export default function Hero() {
                   target="_blank"
                   rel="noopener noreferrer"
                   title="LinkedIn Profile"
-                  className="p-3 rounded-xl bg-white border border-slate-200 text-slate-700 hover:bg-slate-50 hover:text-slate-900 shadow-sm dark:bg-slate-900/80 dark:border-slate-800 dark:text-slate-400 dark:hover:text-cyan-400 transition-all duration-300 hover:scale-105"
+                  className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 text-slate-400 hover:text-cyan-400 shadow-sm transition-all duration-300 hover:scale-105"
                 >
                   <Linkedin className="w-5 h-5" />
                 </a>
@@ -127,7 +127,7 @@ export default function Hero() {
             </motion.div>
           </motion.div>
 
-          {/* Right Hero Visual Code Card (Kept crisp and dark for syntax readability) */}
+          {/* Right Hero Visual Code Card */}
           <motion.div
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
@@ -135,9 +135,9 @@ export default function Hero() {
             className="lg:col-span-5 relative"
           >
             {/* Glowing Backdrop behind Code Window */}
-            <div className="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-2xl blur-lg opacity-30 dark:opacity-25 animate-pulse-glow" />
+            <div className="absolute -inset-1 bg-gradient-to-r from-indigo-500 to-cyan-500 rounded-2xl blur-lg opacity-25 animate-pulse-glow" />
 
-            <div className="relative rounded-2xl p-5 border border-slate-800 bg-slate-950/95 dark:bg-slate-900/90 shadow-2xl overflow-hidden">
+            <div className="relative rounded-2xl p-5 border border-slate-800 bg-slate-900/90 shadow-2xl overflow-hidden">
               {/* Window Header */}
               <div className="flex items-center justify-between border-b border-slate-800 pb-3 mb-4">
                 <div className="flex items-center gap-2">
@@ -174,10 +174,10 @@ export default function Hero() {
                   <span className="text-slate-400">self</span>.tech_stack = [
                 </div>
                 <div className="pl-12 text-cyan-300">
-                  <span className="text-emerald-300">"Next.js"</span>, <span className="text-emerald-300">"FastAPI"</span>, <span className="text-emerald-300">"PostgreSQL"</span>,
+                  <span className="text-emerald-300">"Next.js"</span>, <span className="text-emerald-300">"TypeScript"</span>, <span className="text-emerald-300">"FastAPI"</span>,
                 </div>
                 <div className="pl-12 text-cyan-300">
-                  <span className="text-emerald-300">"Flutter"</span>, <span className="text-emerald-300">"TensorFlow"</span>
+                  <span className="text-emerald-300">"Supabase"</span>, <span className="text-emerald-300">"AWS / Docker"</span>
                 </div>
                 <div className="pl-8">]</div>
                 <div className="pl-4 mt-2">

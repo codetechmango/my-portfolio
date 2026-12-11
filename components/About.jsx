@@ -1,13 +1,12 @@
 'use client';
 
 import { motion } from 'framer-motion';
-import { GraduationCap, Award, BookOpen, Layers, Server, Brain, ShieldCheck, CheckCircle2 } from 'lucide-react';
+import { GraduationCap, Award, Layers, Server, Brain, ShieldCheck, CheckCircle2 } from 'lucide-react';
 
 const stats = [
   { label: 'CGPA @ VIT Chennai', value: '9.08 / 10', icon: GraduationCap, detail: 'Integrated M.Tech SE' },
   { label: 'Class XII (CBSE)', value: '94.4%', icon: Award, detail: 'SKNS PMC VV' },
   { label: 'Class X (CBSE)', value: '90.0%', icon: Award, detail: 'SKNS PMC VV' },
-  { label: 'Hackathon Rank', value: '5th Place', icon: BookOpen, detail: 'Dataquest 2.0 (91 Teams)' },
 ];
 
 const corePillars = [
@@ -35,7 +34,7 @@ const corePillars = [
 
 export default function About() {
   return (
-    <section className="py-20 relative bg-slate-100/60 dark:bg-slate-950/60 border-y border-slate-200 dark:border-slate-900 transition-colors duration-300" id="about">
+    <section className="py-20 relative bg-slate-950/60 border-y border-slate-900" id="about">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Section Header */}
@@ -46,19 +45,19 @@ export default function About() {
           transition={{ duration: 0.5 }}
           className="text-center max-w-3xl mx-auto mb-16"
         >
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-indigo-600 dark:text-cyan-400 mb-2">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-cyan-400 mb-2">
             About Me
           </h2>
-          <h3 className="text-3xl sm:text-4xl font-bold text-slate-900 dark:text-slate-100 tracking-tight">
+          <h3 className="text-3xl sm:text-4xl font-bold text-slate-100 tracking-tight">
             Architecting Resilient Software & <span className="gradient-text">Intelligent Systems</span>
           </h3>
-          <p className="mt-4 text-slate-700 dark:text-slate-400 text-base leading-relaxed">
+          <p className="mt-4 text-slate-400 text-base leading-relaxed">
             Passionate software engineer with a strong academic foundation at VIT Chennai and hands-on experience building production-grade web, mobile, and cloud applications.
           </p>
         </motion.div>
 
         {/* Stats Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 mb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6 mb-16">
           {stats.map((stat, idx) => {
             const Icon = stat.icon;
             return (
@@ -71,16 +70,16 @@ export default function About() {
                 className="glass-card rounded-2xl p-5 relative overflow-hidden group transition-all duration-300"
               >
                 <div className="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
-                  <Icon className="w-12 h-12 text-indigo-600 dark:text-cyan-400" />
+                  <Icon className="w-12 h-12 text-cyan-400" />
                 </div>
-                <div className="w-10 h-10 rounded-xl bg-indigo-50 dark:bg-indigo-950/60 border border-indigo-200 dark:border-indigo-800/60 flex items-center justify-center mb-3">
-                  <Icon className="w-5 h-5 text-indigo-600 dark:text-cyan-400" />
+                <div className="w-10 h-10 rounded-xl bg-indigo-950/60 border border-indigo-800/60 flex items-center justify-center mb-3">
+                  <Icon className="w-5 h-5 text-cyan-400" />
                 </div>
-                <div className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-slate-100 tracking-tight font-mono">
+                <div className="text-2xl sm:text-3xl font-extrabold text-slate-100 tracking-tight font-mono">
                   {stat.value}
                 </div>
-                <div className="text-xs font-semibold text-indigo-700 dark:text-indigo-300 mt-1">{stat.label}</div>
-                <div className="text-[11px] text-slate-600 dark:text-slate-400 mt-0.5">{stat.detail}</div>
+                <div className="text-xs font-semibold text-indigo-300 mt-1">{stat.label}</div>
+                <div className="text-[11px] text-slate-400 mt-0.5">{stat.detail}</div>
               </motion.div>
             );
           })}
@@ -100,31 +99,31 @@ export default function About() {
             <div>
               <div className="flex items-center gap-3 mb-6">
                 <div className="p-2.5 rounded-xl bg-gradient-to-tr from-indigo-600/20 to-cyan-500/20 border border-indigo-500/30">
-                  <GraduationCap className="w-6 h-6 text-indigo-600 dark:text-cyan-300" />
+                  <GraduationCap className="w-6 h-6 text-cyan-300" />
                 </div>
                 <div>
-                  <h4 className="text-lg font-bold text-slate-900 dark:text-slate-100">Integrated M.Tech Software Engineering</h4>
-                  <p className="text-xs text-indigo-600 dark:text-indigo-300 font-semibold">Vellore Institute of Technology, Chennai (2023 – 2028)</p>
+                  <h4 className="text-lg font-bold text-slate-100">Integrated M.Tech Software Engineering</h4>
+                  <p className="text-xs text-indigo-300 font-semibold">Vellore Institute of Technology, Chennai (2023 – 2028)</p>
                 </div>
               </div>
 
-              <div className="space-y-4 text-slate-700 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+              <div className="space-y-4 text-slate-300 text-sm sm:text-base leading-relaxed">
                 <p>
-                  I am an Integrated M.Tech student at VIT Chennai maintaining an academic standing of <span className="text-indigo-600 dark:text-cyan-300 font-bold">9.08/10 CGPA</span>. My focus spans end-to-end full-stack web and mobile development, secure API architectures, and cloud-native deployments.
+                  I am an Integrated M.Tech student at VIT Chennai maintaining an academic standing of <span className="text-cyan-300 font-bold">9.08/10 CGPA</span>. My focus spans end-to-end full-stack web and mobile development, secure API architectures, and cloud-native deployments.
                 </p>
                 <p>
-                  From building smart telemetry applications like <span className="text-slate-900 dark:text-slate-100 font-bold">VoltPulse</span> to cross-platform mobile apps with embedded TensorFlow models like <span className="text-slate-900 dark:text-slate-100 font-bold">Breed Predictor</span>, I bridge complex backend logic with intuitive, pixel-perfect user interfaces.
+                  From building smart telemetry applications like <span className="text-slate-100 font-bold">VoltPulse</span> to cross-platform mobile apps with embedded TensorFlow models like <span className="text-slate-100 font-bold">Breed Predictor</span>, I bridge complex backend logic with intuitive, pixel-perfect user interfaces.
                 </p>
               </div>
             </div>
 
-            <div className="mt-8 pt-6 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-2">
-              <div className="flex items-center gap-2 text-xs text-slate-700 dark:text-slate-400">
-                <CheckCircle2 className="w-4 h-4 text-indigo-600 dark:text-cyan-400 flex-shrink-0" />
+            <div className="mt-8 pt-6 border-t border-slate-800 flex flex-col gap-2">
+              <div className="flex items-center gap-2 text-xs text-slate-400">
+                <CheckCircle2 className="w-4 h-4 text-cyan-400 flex-shrink-0" />
                 <span>Solid grounding in DSA, OS, DBMS, Networks, and Machine Learning.</span>
               </div>
-              <div className="flex items-center gap-2 text-xs text-slate-700 dark:text-slate-400">
-                <CheckCircle2 className="w-4 h-4 text-indigo-600 dark:text-cyan-400 flex-shrink-0" />
+              <div className="flex items-center gap-2 text-xs text-slate-400">
+                <CheckCircle2 className="w-4 h-4 text-cyan-400 flex-shrink-0" />
                 <span>Co-authored peer-reviewed research on IoT Smart Home Automation.</span>
               </div>
             </div>
@@ -144,11 +143,11 @@ export default function About() {
                   className="glass-card rounded-2xl p-5 flex flex-col justify-between"
                 >
                   <div>
-                    <div className="w-10 h-10 rounded-xl bg-slate-100 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/60 flex items-center justify-center mb-3">
-                      <PillarIcon className="w-5 h-5 text-indigo-600 dark:text-cyan-400" />
+                    <div className="w-10 h-10 rounded-xl bg-slate-800/80 border border-slate-700/60 flex items-center justify-center mb-3">
+                      <PillarIcon className="w-5 h-5 text-cyan-400" />
                     </div>
-                    <h5 className="text-sm font-bold text-slate-900 dark:text-slate-100 mb-2">{pillar.title}</h5>
-                    <p className="text-xs text-slate-700 dark:text-slate-400 leading-relaxed">{pillar.description}</p>
+                    <h5 className="text-sm font-bold text-slate-100 mb-2">{pillar.title}</h5>
+                    <p className="text-xs text-slate-400 leading-relaxed">{pillar.description}</p>
                   </div>
                 </motion.div>
               );
